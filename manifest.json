@@ -1,6 +1,6 @@
 {
- "description": "Cohort of published randomized clinical trial reports (PubMed open access) for a trial-safety reconstruction benchmark.",
- "count": 21,
+ "description": "Cohort of published randomized clinical trial reports (PubMed open access) for a trial safety and protocol-deviation reconstruction benchmark.",
+ "count": 46,
  "units": [
   {
    "id": "trial-00099",
@@ -13,11 +13,6 @@
    "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-00132.txt"
   },
   {
-   "id": "trial-00185",
-   "source": "PubMed open-access clinical trial report",
-   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-00185.txt"
-  },
-  {
    "id": "trial-00327",
    "source": "PubMed open-access clinical trial report",
    "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-00327.txt"
@@ -28,19 +23,9 @@
    "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-00343.txt"
   },
   {
-   "id": "trial-00365",
-   "source": "PubMed open-access clinical trial report",
-   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-00365.txt"
-  },
-  {
    "id": "trial-00385",
    "source": "PubMed open-access clinical trial report",
    "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-00385.txt"
-  },
-  {
-   "id": "trial-00432",
-   "source": "PubMed open-access clinical trial report",
-   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-00432.txt"
   },
   {
    "id": "trial-00462",
@@ -106,6 +91,146 @@
    "id": "trial-01098",
    "source": "PubMed open-access clinical trial report",
    "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01098.txt"
+  },
+  {
+   "id": "trial-01213",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01213.txt"
+  },
+  {
+   "id": "trial-01420",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01420.txt"
+  },
+  {
+   "id": "trial-01513",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01513.txt"
+  },
+  {
+   "id": "trial-01573",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01573.txt"
+  },
+  {
+   "id": "trial-01624",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01624.txt"
+  },
+  {
+   "id": "trial-01640",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01640.txt"
+  },
+  {
+   "id": "trial-01666",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01666.txt"
+  },
+  {
+   "id": "trial-01757",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01757.txt"
+  },
+  {
+   "id": "trial-01799",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01799.txt"
+  },
+  {
+   "id": "trial-01934",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01934.txt"
+  },
+  {
+   "id": "trial-01950",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-01950.txt"
+  },
+  {
+   "id": "trial-02015",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02015.txt"
+  },
+  {
+   "id": "trial-02190",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02190.txt"
+  },
+  {
+   "id": "trial-02360",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02360.txt"
+  },
+  {
+   "id": "trial-02429",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02429.txt"
+  },
+  {
+   "id": "trial-02547",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02547.txt"
+  },
+  {
+   "id": "trial-02919",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02919.txt"
+  },
+  {
+   "id": "trial-02920",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02920.txt"
+  },
+  {
+   "id": "trial-02947",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02947.txt"
+  },
+  {
+   "id": "trial-02989",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-02989.txt"
+  },
+  {
+   "id": "trial-03045",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-03045.txt"
+  },
+  {
+   "id": "trial-03066",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-03066.txt"
+  },
+  {
+   "id": "trial-03131",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-03131.txt"
+  },
+  {
+   "id": "trial-03145",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-03145.txt"
+  },
+  {
+   "id": "trial-03147",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-03147.txt"
+  },
+  {
+   "id": "trial-03162",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-03162.txt"
+  },
+  {
+   "id": "trial-03525",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-03525.txt"
+  },
+  {
+   "id": "trial-03548",
+   "source": "PubMed open-access clinical trial report",
+   "text_url": "https://raw.githubusercontent.com/olayis/clinical-trial-reports-corpus/main/trial-03548.txt"
   }
  ]
 }
